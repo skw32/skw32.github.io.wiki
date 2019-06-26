@@ -9,7 +9,7 @@ make mlp
 make test
 ```
 
-Example submission script:
+**Example submission script:**
 ```
 
 ```
@@ -57,7 +57,7 @@ LAMMPS_TARGET_MPI = intel_cpu_intelmpi
 
 # Extra variables
 ```
-Use the following instructions to compile (currently not available to compile with lammps)
+**Use the following instructions to compile (currently not available to compile with lammps):**
 
 ```
 module purge
@@ -66,7 +66,7 @@ make mlp
 make test
 ```
 
-Example submission script:
+**Example submission script:**
 ```
 #!/bin/bash
 #MSUB -q skylake

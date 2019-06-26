@@ -1,14 +1,14 @@
-# Overview of HPC facilities
+# HPC facilities
 
 ## Summer
 `ssh username@summer.intra.cea.fr`
 
-*Useful links:*
+**Useful links:**
 
 - http://summer.intra.cea.fr/wiki/doku.php/summer:main
 - http://summer.intra.cea.fr/qmon
 
-*Example vasp submission script**
+**Example submission script for vasp calculation:**
 
 ```
 #!/bin/bash
@@ -27,7 +27,6 @@ cd $PBS_O_WORKDIR
 mpirun -np 128 /W/av245900/HT-SHARE/vasp_sources/vasp_std-csp
 ```
 
-------------------------------
 
 ## Irene
 
@@ -37,14 +36,15 @@ For more information see: https://www-tgcc.ccc.cea.fr/fr/tgcc/User_documentation
 
 For user support: hotline.tgcc@cea.fr
 
-### Useful paths
+**Useful paths**
+
 `cd $CCCSCRATCHDIR`
 
 `cd $CCCWORKDIR`
 
 `cd $CCCSTOREDIR`
 
-### Submitting jobs
+**Submitting jobs**
 
 - skylake nodes: 48 cores each
 - submit script with: ccc_msub
@@ -53,7 +53,7 @@ For user support: hotline.tgcc@cea.fr
 - For more information on job submission, see: https://www-fr.ccc.cea.fr/docs/irene.info.html#Job_submission
 
 
-### Example submission script for VASP calculation:
+**Example submission script for VASP calculation:**
 
 For VASP, must email hotline.tgcc@cea.fr to request a new user form, you will then be able to load the vasp module, as in the example submission script below.
 

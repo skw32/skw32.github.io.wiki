@@ -34,7 +34,7 @@ mpirun -np 128 /W/av245900/HT-SHARE/vasp_sources/vasp_std-csp
 
 For more information see: https://www-tgcc.ccc.cea.fr/fr/tgcc/User_documentation.html
 
-For user support: hotline.tgcc@cea.fr
+Email address for user support: hotline.tgcc@cea.fr
 
 **Useful paths**
 

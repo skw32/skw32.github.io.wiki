@@ -69,11 +69,17 @@ For VASP, must email hotline.tgcc@cea.fr to request a new user form, you will th
 #MSUB -n 48
 #MSUB -T 6000
 
+# If you are working on several project codes, edit and uncomment the line below
+#module switch dfldatadir/PROJECTCODE
+
 module load vasp
 cd ${BRIDGE_MSUB_PWD}
 ccc_mprun vasp
 
 ```
+
+**Additional options:**
+- Using the test queue: `#MSUB -Q test`
 
 ## Useful additions to your .bashrc
 

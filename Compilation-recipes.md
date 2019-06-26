@@ -1,5 +1,5 @@
 # mlip-v2 on summer
-**Note:** Need source code for both [https://github.com/lammps/lammp](lammps) and mlip-v2. (Must request access to gitlab for the latter)
+**Note:** Need source code for both [lammps](https://github.com/lammps/lammp) and mlip-v2. (Must request access to gitlab for the latter)
 
 ```
 module load gcc/6.3.0 ompi mkl/18

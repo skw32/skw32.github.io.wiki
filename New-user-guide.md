@@ -3,10 +3,29 @@
 ## Summer
 `ssh username@summer.intra.cea.fr`
 
-Useful links:
+### Useful links:
 - http://summer.intra.cea.fr/wiki/doku.php/summer:main
 - http://summer.intra.cea.fr/qmon
 
+### Example vasp submission script
+```
+#!/bin/bash
+#PBS -S /bin/bash
+#PBS -l walltime=48:00:00,nodes=4:ppn=32
+#PBS -m n
+#PBS -q csp
+#PBS -N jobName
+
+ulimit -s unlimited
+module purge
+module load icc/18 impi/18 mkl/18
+
+cd $PBS_O_WORKDIR
+
+mpirun -np 128 /W/av245900/HT-SHARE/vasp_sources/vasp_std-csp
+```
+
+------------------------------
 
 ## Irene
 
@@ -40,7 +59,7 @@ For VASP, must email hotline.tgcc@cea.fr to request a new user form, you will th
 #!/bin/bash
 #MSUB -q skylake
 #MSUB -A gen10765
-#MSUB -r HMS_test
+#MSUB -r jobName
 #MSUB -n 48
 #MSUB -T 6000
 

@@ -13,11 +13,14 @@ Useful links:
 `ssh username@irene-fr.ccc.cea.fr`
 
 For more information see: https://www-tgcc.ccc.cea.fr/fr/tgcc/User_documentation.html
+
 For user support: hotline.tgcc@cea.fr
 
 ### Useful paths
 `cd $CCCSCRATCHDIR`
+
 `cd $CCCWORKDIR`
+
 `cd $CCCSTOREDIR`
 
 ### Submitting jobs

@@ -15,6 +15,8 @@ Submission script:
 ```
 
 # mlip-v2 on irene
+**Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter)
+
 ```
 
 ```

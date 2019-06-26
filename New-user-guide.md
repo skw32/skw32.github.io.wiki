@@ -3,11 +3,13 @@
 ## Summer
 `ssh username@summer.intra.cea.fr`
 
-### Useful links:
+*Useful links:*
+
 - http://summer.intra.cea.fr/wiki/doku.php/summer:main
 - http://summer.intra.cea.fr/qmon
 
-### Example vasp submission script
+*Example vasp submission script**
+
 ```
 #!/bin/bash
 #PBS -S /bin/bash

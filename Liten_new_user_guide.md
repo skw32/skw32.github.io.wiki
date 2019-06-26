@@ -1,0 +1,48 @@
+# Overview of HPC facilities
+
+## Summer
+ssh usernam@summer.intra.cea.fr
+
+Useful links:
+- http://summer.intra.cea.fr/wiki/doku.php/summer:main
+- http://summer.intra.cea.fr/qmon
+
+
+## Irene
+
+`ssh username@irene-fr.ccc.cea.fr`
+
+For more information see: https://www-tgcc.ccc.cea.fr/fr/tgcc/User_documentation.html
+For user support: hotline.tgcc@cea.fr
+
+### Useful paths
+`cd $CCCSCRATCHDIR`
+`cd $CCCWORKDIR`
+`cd $CCCSTOREDIR`
+
+### Submitting jobs
+
+- skylake nodes: 48 cores each
+- submit script with: ccc_msub
+- check queue with: ccc_mpp (or 'ccc_mpp -u $USER' to just see yourself!)
+- execute binary with mpi: ccc_mprun
+- For more information on job submission, see: https://www-fr.ccc.cea.fr/docs/irene.info.html#Job_submission
+
+
+### Example submission script for VASP calculation:
+
+For VASP, must email hotline.tgcc@cea.fr to request a new user form, you will then be able to load the vasp module, as in the example submission script below.
+
+'''
+#!/bin/bash
+#MSUB -q skylake
+#MSUB -A gen10765
+#MSUB -r HMS_test
+#MSUB -n 48
+#MSUB -T 6000
+
+module load vasp
+cd ${BRIDGE_MSUB_PWD}
+ccc_mprun vasp
+
+'''

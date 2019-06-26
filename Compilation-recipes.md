@@ -9,7 +9,7 @@ make mlp
 make test
 ```
 
-Submission script:
+Example submission script:
 ```
 
 ```
@@ -21,7 +21,7 @@ Submission script:
 
 ```
 
-Submission script:
+Example submission script:
 ```
 
 ```

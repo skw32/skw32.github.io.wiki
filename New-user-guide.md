@@ -49,10 +49,11 @@ Email address for user support: hotline.tgcc@cea.fr
 
 **Submitting jobs**
 
-- skylake nodes: 48 cores each
-- submit script with: ccc_msub
-- check queue with: ccc_mpp (or 'ccc_mpp -u $USER' to just see yourself!)
-- execute binary with mpi: ccc_mprun
+- Skylake nodes: 48 cores each
+- Submit script with: ccc_msub
+- Check queue with: ccc_mpp (or 'ccc_mpp -u $USER' to just see yourself!)
+- Execute binary with mpi: ccc_mprun
+- To kill a job: scancel BATCHID (where BATCHID can be found from the queue or when submitting the job)
 - For more information on job submission, see: https://www-fr.ccc.cea.fr/docs/irene.info.html#Job_submission
 
 

@@ -1,7 +1,7 @@
 # Overview of HPC facilities
 
 ## Summer
-ssh usernam@summer.intra.cea.fr
+`ssh username@summer.intra.cea.fr`
 
 Useful links:
 - http://summer.intra.cea.fr/wiki/doku.php/summer:main
@@ -33,7 +33,7 @@ For user support: hotline.tgcc@cea.fr
 
 For VASP, must email hotline.tgcc@cea.fr to request a new user form, you will then be able to load the vasp module, as in the example submission script below.
 
-'''
+```
 #!/bin/bash
 #MSUB -q skylake
 #MSUB -A gen10765
@@ -45,4 +45,4 @@ module load vasp
 cd ${BRIDGE_MSUB_PWD}
 ccc_mprun vasp
 
-'''
+```

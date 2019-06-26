@@ -8,7 +8,7 @@
 - http://summer.intra.cea.fr/wiki/doku.php/summer:main
 - http://summer.intra.cea.fr/qmon
 
-**Example submission script for vasp calculation:**
+**Example submission script for VASP calculation:**
 
 ```
 #!/bin/bash
@@ -45,6 +45,7 @@ For user support: hotline.tgcc@cea.fr
 `cd $CCCSTOREDIR`
 
 >**Warning:** Jobs are run from the scratch directory, but files not accessed for over 60 days will be deleted. The work directory is not purged, but is also not backed up! The store directory is the best for long term storage of data.
+
 
 **Submitting jobs**
 

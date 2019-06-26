@@ -1,7 +1,7 @@
 # HPC facilities
 
 ## Summer
-`ssh username@summer.intra.cea.fr`
+`ssh -X username@summer.intra.cea.fr`
 
 **Useful links:**
 
@@ -30,7 +30,7 @@ mpirun -np 128 /W/av245900/HT-SHARE/vasp_sources/vasp_std-csp
 
 ## Irene
 
-`ssh username@irene-fr.ccc.cea.fr`
+`ssh -X username@irene-fr.ccc.cea.fr`
 
 For more information see: https://www-tgcc.ccc.cea.fr/fr/tgcc/User_documentation.html
 

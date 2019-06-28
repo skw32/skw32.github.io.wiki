@@ -78,13 +78,14 @@ ccc_mprun vasp
 
 ```
 
------------------------------------------------------------------
-
 **Extra notes:**
 - Time (T) is in seconds on irene
 - Using the test queue: `#MSUB -Q test` (Note: QoS is limited to 2 jobs of maximum 30 minutes and 10 nodes each)
 
-## Useful additions to your .bashrc
+
+-----------------------------------------------------------------
+
+# Optional additions to your .bashrc
 
 **Aliases:**
 
@@ -100,7 +101,7 @@ For irene, adding this to your .bashrc will run rsync (in the background) each t
 rsync -a $CCCSCRATCHDIR/. $CCCSTOREDIR/scratchBackup &
 ```
 
-## Misc. useful things for HPC usage
+# Misc. useful things for HPC usage
 
 **SSH-keys:**
 

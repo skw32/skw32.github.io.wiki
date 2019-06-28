@@ -79,7 +79,7 @@ ccc_mprun vasp
 ```
 
 **Extra notes:**
-- Time (T) is in seconds on irene
+- Time (#MSUB -T) is in seconds on irene
 - Using the test queue: `#MSUB -Q test` (Note: QoS is limited to 2 jobs of maximum 30 minutes and 10 nodes each)
 
 

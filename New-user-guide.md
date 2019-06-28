@@ -109,5 +109,5 @@ For setting up ssh keys (for password-less login), see: https://confluence.atlas
 
 **tree:**
 
-`tree -L 3` ls for file depth of 3, very pretty and already installed on irene.
+`tree -L 3` e.g. is like ls for file depth of 3, very pretty and already installed on irene.
 

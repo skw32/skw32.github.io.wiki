@@ -103,3 +103,7 @@ rsync -a $CCCSCRATCHDIR/. $CCCSTOREDIR/scratchBackup &
 
 For setting up ssh keys (for password-less login), see: https://confluence.atlassian.com/bitbucket/set-up-an-ssh-key-728138079.html
 
+**tree:**
+
+`tree -L 3` ls for file depth of 3, very pretty and already installed on irene.
+

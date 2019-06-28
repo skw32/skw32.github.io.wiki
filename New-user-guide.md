@@ -1,6 +1,6 @@
 # HPC facilities
 
-## Summer
+## 1. Summer
 `ssh -X username@summer.intra.cea.fr`
 
 **Useful links:**
@@ -26,9 +26,9 @@ cd $PBS_O_WORKDIR
 
 mpirun -np 128 /W/av245900/HT-SHARE/vasp_sources/vasp_std-csp
 ```
+====================================================
 
-
-## Irene
+## 2. Irene
 
 `ssh -X username@irene-fr.ccc.cea.fr`
 

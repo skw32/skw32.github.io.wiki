@@ -99,8 +99,7 @@ make test
 #MSUB -A gen10765
 #MSUB -r mlp
 
-module purge
-module load intel/17.0.6.256 mpi/intelmpi/2017.0.6.256 mkl/17.0.6.256
+module load intel/17.0.6.256 mpi/openmpi/2.0.4 tbb
 
 cd ${BRIDGE_MSUB_PWD}
 ccc_mprun /PATH-TO-SOURCE-CODE/mlip-v2-master/bin/mlp train TrainedA2B2.mtp_ train.cfg > train_output

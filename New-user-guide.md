@@ -92,15 +92,6 @@ ccc_mprun vasp
 Save yourself some typing with custom commands, e.g. `alias q='ccc_mpp -u $USER'`
 
 
-**Rsync for data backup:**
-
-For irene, adding this to your .bashrc will run rsync (in the background) each time to log in to copy data from scratch to storeage (if, like me, you forget to back this up!)
-
-```
-# rsync -a source/ destination/
-rsync -a $CCCSCRATCHDIR/. $CCCSTOREDIR/scratchBackup &
-```
-
 # Misc. useful things for HPC usage
 
 **SSH-keys:**

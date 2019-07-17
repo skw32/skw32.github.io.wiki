@@ -47,10 +47,11 @@ Email address for user support: hotline.tgcc@cea.fr
 >**Warning:** Jobs are run from the scratch directory, but files not accessed for over 60 days will be deleted. The work directory is not purged, but is also not backed up! The store directory is the best for long term storage of data. (See later for adding rsync backup to your .bashrc)
 
 **Transferring data to irene**
+
 To avoid issues with permissions (that sometimes arise from using scp or tar decompression), using rsync to transfer data with specific options is a good solution. The following alias can be added to the .bashrc on your local machine. Change PROJECTCODE accordingly and this function can be run from the shell just as `irene_rsync what-you-what-to-send where-you-want-to-recieve-it`
 
 ```
-# rsync for irene (issue with gitbit permissions with scp or tar files), rsync below adds correct permissions
+# rsync for irene (issue with gitbit permissions with scp or tar files)
 # Two args: source, destination
 function irene_rsync {
 	rsync -a ${1} ${2} --chmod=Dg+s --chown=:PROJECTCODE

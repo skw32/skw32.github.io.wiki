@@ -24,7 +24,7 @@ module load lammps tbb
 ./configure --compiler=intel --blas=mkl --lammps=${LAMMPS_ROOT} --prefix=ADD-YOUR-PATH-TO-mlip-v2-src
 ```
 
-**You must next make the following changes inside the file `make/config.ml`:
+**You must next make the following changes inside the file `make/config.mk`:**
 ```
 mpiifort => mpifort
 mpiicc => mpicc

@@ -26,9 +26,9 @@ module load lammps tbb
 
 **You must next make the following changes inside the file `make/config.mk`:**
 ```
-mpiifort => mpifort
 mpiicc => mpicc
 mpicpc => mpicxx
+mpiifort => mpifort
 LDFLAGS += -L/opt/intel/ifort-17.0.6.256/system/default/lib/intel64/ -lifcore -L/${MKL_LIBDIR} -lmkl_rt
 ```
 

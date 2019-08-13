@@ -56,7 +56,7 @@ LDFLAGS += -L/opt/intel/ifort-17.0.6.256/system/default/lib/intel64/ -lifcore -L
 You're now ready to compile with:
 ```
 make mlp
-make lammps-shlib
+make lammps
 make test
 ```
 

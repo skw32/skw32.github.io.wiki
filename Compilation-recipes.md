@@ -15,13 +15,20 @@ make test
 ```
 
 # mlip-v2 on irene
+**Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter)
 
-Use the following but add the path to your mlip-v2 source code:
+**You need to have a local copy of the lammps source code and make the following modifications:**
+
+```
+
+```
+
+Use the following but add the path to your mlip-v2 source code and modified lammps source code:
 
 ```
 module purge
 module load lammps tbb
-./configure --compiler=intel --blas=mkl --lammps=${LAMMPS_ROOT} --prefix=ADD-YOUR-PATH-TO-mlip-v2-src
+./configure --compiler=intel --blas=mkl --lammps=ADD-YOUR-PATH-TO-MODIFIED-LAMMPS --prefix=ADD-YOUR-PATH-TO-mlip-v2-src
 ```
 
 **You must next make the following changes inside the file `make/config.mk`:**

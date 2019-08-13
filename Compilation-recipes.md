@@ -17,11 +17,27 @@ make test
 # mlip-v2 on irene
 **Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter)
 
-**You need to have a local copy of the lammps source code and make the following modifications:**
+**IMPORTANT**
 
+You must make some edits to the lammps source code.
+
+>> In 'lammps/src/MAKE/OPTIONS/Makefile.intel_cpu_intelmpi' change 'CC = mpicpc' to 'CC = mpicc'
+>> In 'lammps/src/' create a file called 'Makefile.package' which contains the following:
+```
+# Settings for libraries used by specific LAMMPS packages
+# this file is auto-edited when those packages are included/excluded
+
+PKG_INC =   -I../../lib/mlip -DLMP_USER_INTEL ${TBB_CXXFLAGS} ${MKL_CFLAGS} 
+PKG_PATH =  -L../../lib/mlip 
+PKG_LIB =   -l_mlip_lammps ${CCC_LDFLAGS} -L/opt/intel/ifort-17.0.6.256/system/default/lib/intel64/ -lifcore 
+PKG_CPP_DEPENDS = 
+PKG_LINK_DEPENDS = 
+
+PKG_SYSINC =  $(mlip_SYSINC) 
+PKG_SYSLIB =  $(mlip_SYSLIB) 
+PKG_SYSPATH = $(mlip_SYSPATH)
 ```
 
-```
 
 Use the following but add the path to your mlip-v2 source code and modified lammps source code:
 

@@ -17,13 +17,10 @@ make test
 # mlip-v2 on irene
 **Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter)
 
-**IMPORTANT**
+**IMPORTANT:** You must make some edits to the lammps source code.
 
-You must make some edits to the lammps source code.
-
-> In 'lammps/src/MAKE/OPTIONS/Makefile.intel_cpu_intelmpi' change 'CC = mpicpc' to 'CC = mpicc'
-
-> In 'lammps/src/' create a file called 'Makefile.package' which contains the following:
+> 1. In 'lammps/src/MAKE/OPTIONS/Makefile.intel_cpu_intelmpi' change 'CC = mpicpc' to 'CC = mpicc'
+> 2. In 'lammps/src/' create a file called 'Makefile.package' which contains the following:
 ```
 # Settings for libraries used by specific LAMMPS packages
 # this file is auto-edited when those packages are included/excluded

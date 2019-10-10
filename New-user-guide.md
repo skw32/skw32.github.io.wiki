@@ -79,6 +79,7 @@ For VASP, must email hotline.tgcc@cea.fr to request a new user form, you will th
 #MSUB -r jobName
 #MSUB -n 48
 #MSUB -T 6000
+#MSUB -m work
 
 # If you are working on several project codes, edit and uncomment the line below
 #module switch dfldatadir/PROJECTCODE

@@ -1,6 +1,6 @@
-# Bash script to zip up all WAVECARs in specified directory
+## Bash script to zip up all WAVECARs in specified directory
 
-`
+```
 #!/bin/sh
 
 dirToZip='/home/suzannekwallace/Projects/Co_xMn_{3-x}O_4/comparisonStudy_NNandMTP/cleanedSetsABC/labelled/mySetCrelaxations'
@@ -18,4 +18,4 @@ rm zip_wavecars
 echo "Disk usage in dir after:"
 du -sh i${dirToZip}
 
-`
+```

@@ -16,6 +16,6 @@ chmod u+x zip_wavecars
 rm zip_wavecars
 
 echo "Disk usage in dir after:"
-du -sh i${dirToZip}
+du -sh ${dirToZip}
 
 ```

@@ -62,6 +62,10 @@ However, if you wish to modify the generation of the cfg file in anyway, a custo
 
 
 ## 2. Calculate energies, forces, stresses (EFS) of a test set
+
+> **Caution!**
+> If you want the order of structures in your output to match your input .cfg files, you should not run in parallel
+
 ### Input files:
 - (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
 - .cfg file for the structures in the training data

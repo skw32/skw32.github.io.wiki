@@ -61,25 +61,59 @@ done
 However, if you wish to modify the generation of the cfg file in anyway, a customisable jupyter notebook for this task can be found [here](https://github.com/skw32/skw32.github.io/blob/master/generateShapeevCFG_splitTestTrain.ipynb).
 
 
+***
+
 ## 2. Calculate energies, forces, stresses (EFS) of a test set
 
 > **Caution!**
 > If you want the order of structures in your output to match your input .cfg files, you should not run in parallel
 
 ### Input files:
-- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
-- .cfg file for the structures in the training data
+- Trained potential from step1 (usually named Trained.mtp_)
+- .cfg file for the structures in the test set
 - submission script
-- mlip.ini?
+- mlip.ini
+
+## Example mlip.ini:
+```
+mlip						mtpr			# <string>	MLIP type: "MTP" or "void"
+	mlip:load-from			Trained.mtp_	# <string> 	Filename with MTP. If not specified driver operates directly with Ab-Initio model (without additional routines)
+calculate-efs			TRUE			# <bool> 	Enables/disables EFS calculation by MTP (disabled learning may be usefull in pure learning/selection regime for best performance)
+write-cfgs				out/testSet_EFSbyMTP.cfg	# <string>	File for writing all processed configurations. No confuguration recording if not specified
+log				stdout			# <string>	Where to write MLIP log. No logging if not specified; if "stdout" and "stderr" corresponds to standard output streams; otherwise log will be outputed to file with that name
+```
 
 ### Example submission script for irene for this task:
 ```
+#!/bin/bash
+#MSUB -q skylake
+#MSUB -n 48
+#MSUB -T 43200
+#MSUB -A gen10765
+#MSUB -r C12oh2tdVolCon
+
+#MSUB -m work
+
+module purge
+module load lammps tbb
+module load intel/17.0.6.256 mpi/openmpi/2.0.4 tbb
+
+
+mkdir ./out
+# Body:
+# This calculates energy, forces and stresses (EFS) with fitted.mtp
+# for all configurations from the database trainset.cfg, 
+# and saves configurations with this data to out/testSet_EFSbyMTP.cfg
+mlp run mlip.ini --filename=test_C12oh2td_115.cfg --log=stdout
+
 ``` 
+
+***
 
 ## 3. Check errors (RMSE, etc.) for predictions on a test set
 ### Input files:
-- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
-- .cfg file for the structures in the training data
+- Trained potential from step1 (usually named Trained.mtp_)
+- .cfg file for the structures in the test set
 - submission script
 - mlip.ini?
 
@@ -87,10 +121,13 @@ However, if you wish to modify the generation of the cfg file in anyway, a custo
 ```
 ``` 
 
+
+***
+
 ## 4. Active selection of structures from a data set (to calculate and add to a training set)
 ### Input files:
-- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
-- .cfg file for the structures in the training data
+- Trained potential from step1 (usually named Trained.mtp_)
+- .cfg file for the structures in the data set
 - submission script
 - mlip.ini?
 

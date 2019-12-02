@@ -1,7 +1,7 @@
 ## 1. Train a potential using a data set
 
 ### Input files:
-- ...g.mtp (an untrained potential of chosen basis set size)
+- (8,16,20,...)g.mtp (an untrained potential of chosen basis set size)
 - .cfg file for the structures in the training data
 - submission script
 
@@ -47,11 +47,11 @@ module load lammps tbb
 for dir in /ccc/work/cont003/gen10765/wallaces/Projects/Co_xMn_{3-x}O_4/cleanedSets_ABC/labelled/*/con*/OUTCAR 
 
 do
-    # Add all structures doing relaxation
+    # Option 1: Add all structures doing relaxation
     mlp convert-cfg --input-format=vasp-outcar $dir $outDir/tmp.cfg
-    # Add only last structure
+    # Option 2: Add only last structure
     #mlp convert-cfg --last --input-format=vasp-outcar $dir $outDir/tmp.cfg
-    # Add only first structure
+    # Option 3: Add only first structure
     #mlp convert-cfg --fist --input-format=vasp-outcar $dir $outDir/tmp.cfg
 
     cat $outDir/tmp.cfg >> $outDir/CoMn3O4_alloy.cfg    

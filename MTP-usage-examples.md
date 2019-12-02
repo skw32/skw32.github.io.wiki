@@ -58,5 +58,5 @@ do
 
 done
 ```
-However, if you wish to modify the generation of the cfg file in anyway, a customisable jupyter notebook for this task can be found [here]().
+However, if you wish to modify the generation of the cfg file in anyway, a customisable jupyter notebook for this task can be found [here](https://github.com/skw32/skw32.github.io/blob/master/generateShapeevCFG_splitTestTrain.ipynb).
 

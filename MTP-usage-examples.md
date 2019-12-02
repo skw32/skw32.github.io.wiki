@@ -78,7 +78,8 @@ However, if you wish to modify the generation of the cfg file in anyway, a custo
 - mlip.ini
 
 #### Outputs:
-- cfg file (with specified name in specified output dir)
+- cfg file (with specified name in specified output dir, 'out/testSet_EFSbyMTP.cfg' in the e.g. below)
+
 Small bash script to extract just the energies from this cfg file:
 ```
 #!/bin/bash

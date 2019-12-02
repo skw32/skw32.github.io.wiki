@@ -62,8 +62,35 @@ However, if you wish to modify the generation of the cfg file in anyway, a custo
 
 
 ## 2. Calculate energies, forces, stresses (EFS) of a test set
+### Input files:
+- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
+- .cfg file for the structures in the training data
+- submission script
+- mlip.ini?
+
+### Example submission script for irene for this task:
+```
+``` 
 
 ## 3. Check errors (RMSE, etc.) for predictions on a test set
+### Input files:
+- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
+- .cfg file for the structures in the training data
+- submission script
+- mlip.ini?
+
+### Example submission script for irene for this task:
+```
+``` 
 
 ## 4. Active selection of structures from a data set (to calculate and add to a training set)
+### Input files:
+- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
+- .cfg file for the structures in the training data
+- submission script
+- mlip.ini?
+
+### Example submission script for irene for this task:
+```
+``` 
 

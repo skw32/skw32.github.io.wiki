@@ -60,3 +60,10 @@ done
 ```
 However, if you wish to modify the generation of the cfg file in anyway, a customisable jupyter notebook for this task can be found [here](https://github.com/skw32/skw32.github.io/blob/master/generateShapeevCFG_splitTestTrain.ipynb).
 
+
+## 2. Calculate energies, forces, stresses (EFS) of a test set
+
+## 3. Check errors (RMSE, etc.) for predictions on a test set
+
+## 4. Active selection of structures from a data set (to calculate and add to a training set)
+

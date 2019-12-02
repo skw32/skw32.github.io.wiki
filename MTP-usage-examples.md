@@ -1,7 +1,7 @@
 ## 1. Train a potential using a data set
 
 ### Input files:
-- (8,16,20,...)g.mtp (an untrained potential of chosen basis set size)
+- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
 - .cfg file for the structures in the training data
 - submission script
 

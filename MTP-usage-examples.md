@@ -50,7 +50,7 @@ module load lammps tbb
 for dir in /ccc/work/cont003/gen10765/wallaces/Projects/Co_xMn_{3-x}O_4/cleanedSets_ABC/labelled/*/con*/OUTCAR 
 
 do
-    # Option 1: Add all structures doing relaxation
+    # Option 1: Add all structures during relaxation
     mlp convert-cfg --input-format=vasp-outcar $dir $outDir/tmp.cfg
     # Option 2: Add only last structure
     #mlp convert-cfg --last --input-format=vasp-outcar $dir $outDir/tmp.cfg

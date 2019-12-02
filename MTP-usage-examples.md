@@ -1,11 +1,62 @@
 ## 1. Train a potential using a data set
-Select an untrained potential to start with, e.g. 16g.mtp, 20g.mtp or 24g.mtp. A higher number implies a larger basis set, this is something that should be tested to see which potential produces the best predictive performance.
 
 ### Input files:
--
--
+- ...g.mtp (an untrained potential of chosen basis set size)
+- .cfg file for the structures in the training data
+- submission script
 
-### Example submission script:
+### Example submission script for irene for this task:
 ```
+#!/bin/bash
+#MSUB -q skylake
+#MSUB -n 48
+#MSUB -T 43200
+#MSUB -A gen10765
+#MSUB -r C12oh2tdvolCon
 
+#MSUB -m work
+
+module purge
+module load lammps tbb
+module load intel/17.0.6.256 mpi/openmpi/2.0.4 tbb
+
+# mlp train potential.mtp train_set.cfg [options]:
+#  trains potential.mtp on the training set from train_set.cfg
+
+ccc_mprun -n 48 mlp train 08g.mtp train_all_670.cfg > training.out
 ``` 
+
+### Untrained potentials
+Select an untrained potential to start with from those distributed with the MTP package, e.g. 16g.mtp, 20g.mtp or 24g.mtp. A higher number implies a larger basis set, this is something that should be tested to see which potential produces the best predictive performance. Potentials with larger basis sets are slower to train, but can improve performance. Note for small data sets, large basis sets may also result in over fitting.
+
+### cfg file
+There is a utility to produce this file automatically for a data set using a feature from mtp, an example submission script (and 3 options) for doing this task are:
+```
+#!/bin/bash
+#MSUB -q skylake
+#MSUB -n 48
+#MSUB -T 43200
+#MSUB -A gen10765
+#MSUB -r mlp_prep
+#MSUB -m work
+
+module purge
+module load lammps tbb
+
+# Directories storing all OUTCARs of structures you wish to add to your cfg file
+for dir in /ccc/work/cont003/gen10765/wallaces/Projects/Co_xMn_{3-x}O_4/cleanedSets_ABC/labelled/*/con*/OUTCAR 
+
+do
+    # Add all structures doing relaxation
+    mlp convert-cfg --input-format=vasp-outcar $dir $outDir/tmp.cfg
+    # Add only last structure
+    #mlp convert-cfg --last --input-format=vasp-outcar $dir $outDir/tmp.cfg
+    # Add only first structure
+    #mlp convert-cfg --fist --input-format=vasp-outcar $dir $outDir/tmp.cfg
+
+    cat $outDir/tmp.cfg >> $outDir/CoMn3O4_alloy.cfg    
+
+done
+```
+However, if you wish to modify the generation of the cfg file in anyway, a customisable jupyter notebook for this task can be found [here]().
+

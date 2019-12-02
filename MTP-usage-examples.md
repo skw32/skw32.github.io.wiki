@@ -5,6 +5,9 @@
 - .cfg file for the structures in the training data
 - submission script
 
+#### Outputs:
+- Trained.mtp_
+
 #### Example submission script for irene for this task:
 ```
 #!/bin/bash
@@ -74,6 +77,20 @@ However, if you wish to modify the generation of the cfg file in anyway, a custo
 - submission script
 - mlip.ini
 
+#### Outputs:
+- cfg file (with specified name in specified output dir)
+Small bash script to extract just the energies from this cfg file:
+```
+#!/bin/bash
+
+# Specify cfg file to extract from
+inp='testSet_EFSbyMTP.cfg'
+# Specify name for energy output file
+out='orderedMTP.dat'
+
+grep -A1 Energy $inp | sed -n '1~3!p' | sed -n '0~2!p' > $out
+```
+
 #### Example mlip.ini for this task:
 ```
 mlip						mtpr			# <string>	MLIP type: "MTP" or "void"
@@ -116,6 +133,9 @@ mlp run mlip.ini --filename=test_C12oh2td_115.cfg --log=stdout
 - .cfg file for the structures in the test set
 - submission script
 - mlip.ini
+
+#### Outputs:
+- output file streamed to in submission script ('out' in the e.g. below)
 
 #### Example mlip.ini for this task:
 ```
@@ -161,6 +181,9 @@ ccc_mprun -n 48 mlp calc-errors Trained.mtp_ test_C12oh2td_115.cfg > out
 - .cfg file for the structures in the data set
 - submission script
 - mlip.ini
+
+#### Outputs:
+- cfg file (in 'out/selected.cfg' in e.g. below) containing all structures selected from the data set
 
 #### Example mlip.ini for this task:
 > Note it is important to select 'mtpr' not 'mtp' for mlip on the top line to use the more recent version of the software (for multicomponent systems).

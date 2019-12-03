@@ -7,6 +7,7 @@
 
 #### Outputs:
 - Trained.mtp_
+- training.out (RMSE, etc. during training)
 
 #### Example submission script for irene for this task:
 ```

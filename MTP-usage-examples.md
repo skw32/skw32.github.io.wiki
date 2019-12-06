@@ -192,7 +192,7 @@ Used with a potential already trained on some data to determine if structures fr
 - cfg file (in 'out/selected.cfg' in e.g. below) containing all structures selected from the data set
 
 #### Example mlip.ini for this task:
-> Note it is important to select 'mtpr' not 'mtp' for mlip on the top line to use the more recent version of the software (for multicomponent systems).
+> **Note:** it is important to select 'mtpr' not 'mtp' for mlip on the top line to use the more recent version of the software (for multicomponent systems).
 
 ```
 mlip                        mtpr            # <string>  MLIP type: "MTP" or "void"

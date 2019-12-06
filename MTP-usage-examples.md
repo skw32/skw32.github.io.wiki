@@ -178,6 +178,8 @@ ccc_mprun -n 48 mlp calc-errors Trained.mtp_ test_C12oh2td_115.cfg > out
 ***
 
 ## 4. Active selection of structures from a data set (to calculate and add to a training set)
+Used with a potential already trained on some data to determine if structures from a new data set would result in an extrapolation of the potential, and hence should be calculated with DFT and added to the training set. The 'threshold' can be tuned in the mlip.ini file and is commonly set to be between 2.0 and 10.0 (it must always be >1.0)
+
 #### Input files:
 - Trained potential from step1 (usually named Trained.mtp_)
 - .cfg file for the structures in the data set

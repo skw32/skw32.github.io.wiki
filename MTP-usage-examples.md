@@ -226,10 +226,14 @@ module load intel/17.0.6.256 mpi/openmpi/2.0.4 tbb
 TMP_DIR=./out
 mkdir -p $TMP_DIR
 
+
+# !! OUTDATED!! Use command below instead
 # Body:
 # This reads sparse.cfg, selects the configurations with active learning (by energy equation),
 # and saves the selected configurations to out/selected.cfg
-mlp run mlip.ini --filename=test_C12oh2td_115.cfg --log=stdout
+#mlp run mlip.ini --filename=test_C12oh2td_115.cfg --log=stdout
+
+mlp select-add Trained.mtp_ train_all_820.cfg test_C12oh2td_115.cfg diff.cfg
 
 ``` 
 

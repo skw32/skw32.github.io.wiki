@@ -39,6 +39,10 @@ module load intel/17.0.6.256 mpi/openmpi/2.0.4 tbb
 #  trains potential.mtp on the training set from train_set.cfg
 
 ccc_mprun -n 48 mlp train 08g.mtp train_all_670.cfg > training.out
+
+# Options during training should be added as args to line above, e.g.:
+# ccc_mprun -n 48 mlp train --energy-weight=0.9 08g.mtp train_all_670.cfg > training.out
+# For the full list of options and to see the default values, use 'mlp help train'
 ``` 
 
 #### Untrained potentials

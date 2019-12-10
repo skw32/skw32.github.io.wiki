@@ -4,7 +4,9 @@ See the 'Compilation recipes' page for instructions to install mlp on the cluste
 
 Documentation for mlp can be obtained using:
 > mlp help
+
 > mlp list --> to see a list of possible commands
+
 > mlp help [command] --> shows options for each command and states the default values
 
 ## 1. Train a potential using a data set

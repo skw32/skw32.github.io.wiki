@@ -9,6 +9,10 @@ Documentation for mlp can be obtained using:
 
 > mlp help [command] --> shows options for each command and states the default values
 
+
+***
+
+
 ## 1. Train a potential using a data set
 
 #### Input files:

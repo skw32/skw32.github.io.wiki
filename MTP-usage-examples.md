@@ -1,3 +1,12 @@
+## 0. Installation
+
+See the 'Compilation recipes' page for instructions to install mlp on the clusters: Irene and summer. Once installed, it is useful to add mlp to your path by putting the following line in your .bashrc: `export PATH=path_to_mlp_bin:$PATH`
+
+Documentation for mlp can be obtained using:
+> mlp help
+> mlp list --> to see a list of possible commands
+> mlp help [command] --> shows options for each command and states the default values
+
 ## 1. Train a potential using a data set
 
 #### Input files:

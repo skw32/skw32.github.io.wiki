@@ -16,8 +16,9 @@ Documentation for mlp can be obtained using:
 ## 1. Train a potential using a data set
 
 #### Input files:
-- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
 - .cfg file for the structures in the training data
+- (8,16,20,...)g.mtp: an untrained potential of chosen basis set size
+- or pre-trained potential you wish to train further with additional data (note it is necessary to still include structures from previous training set in the cfg file if you do this)
 - submission script
 
 #### Outputs:

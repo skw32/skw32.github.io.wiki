@@ -1,5 +1,5 @@
 # mlip-v2 on summer
-**Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter)
+**Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter, send an [email](http://www.shapeev.com))
 
 ```
 module load gcc/6.3.0 ompi mkl/18
@@ -15,7 +15,7 @@ make test
 ```
 
 # mlip-v2 on irene
-**Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter)
+**Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter, send an [email](http://www.shapeev.com))
 
 **IMPORTANT:** You must make some edits to the lammps source code.
 

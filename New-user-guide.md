@@ -20,11 +20,12 @@
 
 ulimit -s unlimited
 module purge
-module load icc/18 impi/18 mkl/18
+module load gcc/7.1.0 ompi/3.1.1 mkl/18
 
 cd $PBS_O_WORKDIR
 
-mpirun -np 128 /W/av245900/HT-SHARE/vasp_sources/vasp_std-csp
+mpirun -np 128 /W/av245900/Codes/VASP_5.4.4_gcc_skylake/vasp.5.4.4/bin/vasp_std
+
 ```
 ---------------------------------------------------------
 

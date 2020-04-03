@@ -55,6 +55,8 @@ For checking jobs in the queue: `ccc_mpp -u $USER`
 
 For checking remaining project hours: `ccc_myproject`
 
+To kill a job: `scancel BATCHID`
+
 **Transferring data to irene**
 
 To avoid issues with permissions (that sometimes arise from using scp or tar decompression), using rsync to transfer data with specific options is a good solution. The following alias can be added to the .bashrc on your local machine. Change PROJECTCODE accordingly and this function can be run from the shell just as `irene_rsync what-you-what-to-send where-you-want-to-recieve-it`

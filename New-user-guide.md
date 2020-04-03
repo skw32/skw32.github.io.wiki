@@ -98,6 +98,16 @@ ccc_mprun vasp
 
 -----------------------------------------------------------------
 
+# Useful commands on irene
+
+```
+For submitting a job: ccc_msub
+For checking jobs in the queue: ccc_mpp -u $USER
+For checking remaining project hours: ccc_myproject
+```
+
+————————————————————————————————
+
 # Optional additions to your .bashrc
 
 **Aliases:**

@@ -47,6 +47,14 @@ Email address for user support: hotline.tgcc@cea.fr
 
 >**Warning:** Jobs are run from the scratch directory, but files not accessed for over 60 days will be deleted. The work directory is not purged, but is also not backed up! The store directory is the best for long term storage of data. (See later for adding rsync backup to your .bashrc)
 
+**Useful commands on irene**
+
+For submitting a job: `ccc_msub`
+
+For checking jobs in the queue: `ccc_mpp -u $USER`
+
+For checking remaining project hours: `ccc_myproject`
+
 **Transferring data to irene**
 
 To avoid issues with permissions (that sometimes arise from using scp or tar decompression), using rsync to transfer data with specific options is a good solution. The following alias can be added to the .bashrc on your local machine. Change PROJECTCODE accordingly and this function can be run from the shell just as `irene_rsync what-you-what-to-send where-you-want-to-recieve-it`
@@ -97,16 +105,6 @@ ccc_mprun vasp
 
 
 -----------------------------------------------------------------
-
-# Useful commands on irene
-
-```
-For submitting a job: ccc_msub
-For checking jobs in the queue: ccc_mpp -u $USER
-For checking remaining project hours: ccc_myproject
-```
-
-————————————————————————————————
 
 # Optional additions to your .bashrc
 

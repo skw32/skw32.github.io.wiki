@@ -1,6 +1,6 @@
 ***
 **UPDATE: There has been a new MLIP release since these instructions were written. 
-When using below check the updated manual [https://gitlab.com/ashapeev/mlip-2-paper-supp-info/](here) and see the latest MLIP paper [here](https://arxiv.org/abs/2007.08555).**
+When using below check the updated manual [here](https://gitlab.com/ashapeev/mlip-2-paper-supp-info/) and see the latest MLIP paper [here](https://arxiv.org/abs/2007.08555).**
 ***
 
 ## 0. Installation

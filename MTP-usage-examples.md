@@ -1,3 +1,6 @@
+> **UPDATE:** There has been a new MLIP release since these instructions were written. When using below check the updated documentation and see the latest MLIP paper [here](https://arxiv.org/abs/2007.08555).
+
+
 ## 0. Installation
 
 See the 'Compilation recipes' page for instructions to install mlp on the clusters: Irene and summer. Once installed, it is useful to add mlp to your path by putting the following line in your .bashrc: `export PATH=path_to_mlp_bin:$PATH`

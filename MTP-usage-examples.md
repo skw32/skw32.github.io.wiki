@@ -1,5 +1,6 @@
 ```
-**UPDATE: There has been a new MLIP release since these instructions were written. When using below check the updated documentation and see the latest MLIP paper [here](https://arxiv.org/abs/2007.08555).**
+**UPDATE:** There has been a new MLIP release since these instructions were written. 
+When using below check the updated documentation and see the latest MLIP paper [here](https://arxiv.org/abs/2007.08555).
 ```
 
 

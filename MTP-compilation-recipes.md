@@ -2,7 +2,7 @@
 **Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter, send an [email](http://www.shapeev.com))
 
 ```
-module load gcc/6.3.0 ompi mkl/18
+module load gcc/7.1.0 ompi/3.1.1 mkl/18
 ./configure --blas=mkl --lammps=path_to_lammps
 make lammps
 make mlp
@@ -11,7 +11,25 @@ make test
 
 **Example submission script:**
 ```
+#!/bin/bash
+#PBS -S /bin/bash
+#PBS -l walltime=04:59:59,nodes=1:ppn=32
+#PBS -m n
+#PBS -q csp
+#PBS -N MTP_newBin
 
+ulimit -s unlimited
+module purge
+module load gcc/7.1.0 ompi/3.1.1 mkl/18
+
+cd $PBS_O_WORKDIR
+
+# This calculates energy, forces and stresses (EFS) with fitted.mtp
+# for all configurations from the database trainset.cfg, 
+# and saves configurations with this data to out/testSet_EFSbyMTP.cfg
+
+mkdir ./out
+mpirun -np 32 path-to-MTP-src/mlip-v2-master/bin/mlp run mlip.ini --filename=structures_to_calc_with_MTP.cfg --log=stdout
 ```
 
 # mlip-v2 on irene

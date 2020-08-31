@@ -2,7 +2,7 @@
 **Note:** Need source code for both [lammps](https://github.com/lammps/lammps) and mlip-v2. (Must request access to gitlab for the latter, send an [email](http://www.shapeev.com))
 
 ```
-module load gcc/7.1.0 ompi/3.1.1 mkl/18
+module load gcc/9.3.0 ompi/4.0.4 mkl/18
 ./configure --blas=mkl --lammps=path_to_lammps
 make lammps
 make mlp
@@ -20,7 +20,7 @@ make test
 
 ulimit -s unlimited
 module purge
-module load gcc/7.1.0 ompi/3.1.1 mkl/18
+module load gcc/9.3.0 ompi/4.0.4 mkl/18
 
 cd $PBS_O_WORKDIR
 
